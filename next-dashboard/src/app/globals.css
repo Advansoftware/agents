@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-press-start: var(--font-press-start);
+  --font-vt323: var(--font-vt323);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+}
+
+body {
+  background: #1a1a2e;
+  font-family: var(--font-vt323), monospace;
+  overflow-x: hidden;
+  cursor: default;
+}

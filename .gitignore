@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+next-dashboard/node_modules/
+supabase/node_modules/
+
+# Next.js build
+next-dashboard/.next/
+next-dashboard/out/
+
+# Production
+build/
+dist/
+
+# Env files
+.env*
+next-dashboard/.env*
+supabase/.env*
+
+# Logs
+*.log
+next-dashboard/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Project specific (optional: if you want to push these, remove them)
+.agents/
+.claude/
+.mcp.json
+skills-lock.json
+
+# Typescript
+*.tsbuildinfo
+next-dashboard/next-env.d.ts
